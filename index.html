@@ -2039,6 +2039,24 @@
             animation: gold-gloss 6s ease-in-out infinite alternate;
         }
 
+        .country-dialog {
+            border-color: rgba(193, 153, 70, 0.78);
+            background: rgba(255, 253, 248, 0.84);
+            backdrop-filter: blur(14px) saturate(115%);
+            box-shadow: 0 24px 80px rgba(13, 30, 48, 0.24), 0 0 28px rgba(219, 174, 79, 0.12);
+            color: #174b78;
+        }
+
+        .country-dialog::backdrop {
+            background: rgba(16, 34, 56, 0.34);
+            backdrop-filter: blur(4px);
+        }
+
+        .country-dialog__facts div {
+            border-color: rgba(193, 153, 70, 0.28);
+            background: rgba(255, 255, 255, 0.58);
+        }
+
         @media (prefers-reduced-motion: reduce) {
             .learning-flow,
             .content-section,
@@ -2212,8 +2230,8 @@
 </head>
 <body>
     <div class="ambient-background" aria-hidden="true">
-        <video class="ambient-video" id="ambient-video" muted loop playsinline preload="none" poster="https://images.pexels.com/videos/7692854/pexels-photo-7692854.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
-            <source src="https://videos.pexels.com/video-files/7692854/7692854-hd_1280_720_25fps.mp4" type="video/mp4">
+        <video class="ambient-video" id="ambient-video" muted loop playsinline preload="none" poster="https://images.pexels.com/videos/5725951/adult-business-businessman-businesswoman-5725951.jpeg">
+            <source src="https://videos.pexels.com/video-files/5725951/5725951-uhd_2560_1440_30fps.mp4" type="video/mp4">
         </video>
     </div>
     <section class="landing-screen" id="landing-screen" aria-labelledby="landing-title">
@@ -2232,7 +2250,7 @@
                 <div class="landing-highlights" aria-label="What you can explore">
                     <span class="landing-highlight">5 Business Protocols</span>
                     <span class="landing-highlight">Interactive Hofstede Radar</span>
-                    <span class="landing-highlight">APA-Cited Insights</span>
+                    <span class="landing-highlight">Source-Backed Insights</span>
                 </div>
                 <button class="landing-enter" id="enter-homepage" type="button">
                     <span>Enter the Experience</span>
@@ -2241,7 +2259,7 @@
                 <p class="landing-note">An interactive comparison of Canada and Japan</p>
                 <p class="landing-media-credit">
                     <span>Opening photo: <a href="https://www.pexels.com/photo/business-meeting-in-modern-conference-room-31739411/" target="_blank" rel="noopener noreferrer">Misbaa eri / Pexels</a></span>
-                    <span>Background video: <a href="https://www.pexels.com/video/a-group-of-people-in-a-meeting-7692854/" target="_blank" rel="noopener noreferrer">Yan Krukau / Pexels</a></span>
+                    <span>Background video: <a href="https://www.pexels.com/video/people-having-a-meeting-5725951/" target="_blank" rel="noopener noreferrer">Artem Podrez / Pexels</a></span>
                 </p>
             </div>
             <div class="landing-visual" aria-hidden="true">
@@ -2311,13 +2329,13 @@
             <button class="page-tab" id="tab-basic-info" type="button" role="tab" aria-selected="true" aria-controls="page-basic-info" tabindex="0">Country Information</button>
             <button class="page-tab" id="tab-protocols" type="button" role="tab" aria-selected="false" aria-controls="page-protocols" tabindex="-1">Business Etiquette</button>
             <button class="page-tab" id="tab-hofstede" type="button" role="tab" aria-selected="false" aria-controls="page-hofstede" tabindex="-1">Hofstede Dimensions</button>
-            <button class="page-tab" id="tab-references" type="button" role="tab" aria-selected="false" aria-controls="page-references" tabindex="-1">APA References</button>
+            <button class="page-tab" id="tab-references" type="button" role="tab" aria-selected="false" aria-controls="page-references" tabindex="-1">Sources</button>
         </nav>
 
         <section class="page-panel" id="page-basic-info" role="tabpanel" aria-labelledby="tab-basic-info" tabindex="0" data-page-view>
             <section class="content-section" aria-labelledby="basic-info-title">
                 <h2 class="content-section__heading" id="basic-info-title">Country Basic Information</h2>
-                <p class="content-section__intro">Select Canada or Japan to view its capital, region, currency, languages, and business overview.</p>
+                <p class="content-section__intro">Select Canada or Japan to view its capital, region, currency, languages, and business overview. Country facts and trade context are drawn from official government sources (Global Affairs Canada, 2026; Government of Japan, n.d.; Government of Canada, n.d.).</p>
         <section class="comparison" aria-label="Business culture comparison">
             <article class="country-card country-card--canada" data-country="canada" tabindex="0" role="button" aria-label="View basic information about Canada" aria-haspopup="dialog" aria-controls="country-dialog" aria-expanded="false">
                 <div class="country-card__content">
@@ -2348,8 +2366,8 @@
 
         <p class="note">
             This comparison explores Canada and Japan across communication, decision-making, and cultural dimensions.
-            National scores and etiquette
-            examples describe broad tendencies, not rules for individuals or every organization (The Culture Factor Group Oy, n.d.).
+            National scores and etiquette examples describe broad tendencies, not rules for individuals or every organization
+            (The Culture Factor Group Oy, n.d.; Vancouver Island University, n.d.).
         </p>
             </section>
         </section>
@@ -2361,7 +2379,8 @@
                 Open each topic for a side-by-side overview. Regional, industry, organizational,
                 and individual differences matter across both countries.
                 The examples are practical generalizations, not prescriptions
-                (Vancouver Island University, n.d.; The Culture Factor Group Oy, n.d.).
+                (Vancouver Island University, n.d.; Trade Commissioner Service, 2025;
+                The Culture Factor Group Oy, n.d.).
             </p>
 
             <details class="protocol" open>
@@ -2370,11 +2389,11 @@
                     <div class="protocol__columns">
                         <article class="protocol__country">
                             <h3>Canada</h3>
-                            <p>A courteous greeting, a brief handshake where customary, and clear introductions are safe defaults. Use a person's stated name and pronunciation; in bilingual or multicultural settings, follow their language preference (The Culture Factor Group Oy, n.d.).</p>
+                            <p>A courteous greeting, a brief handshake where customary, and clear introductions are safe defaults. Use a person's stated name and pronunciation; in bilingual or multicultural settings, follow their language preference (Vancouver Island University, n.d.; Government of Canada, n.d.).</p>
                         </article>
                         <article class="protocol__country">
                             <h3>Japan</h3>
-                            <p>Formal bows or handshakes may be used depending on the setting. Exchange business cards respectfully, with two hands and the Japanese side facing up, and match the other person's formality.</p>
+                            <p>Formal bows or handshakes may be used depending on the setting. Exchange business cards respectfully, present them so the recipient can read them, and match the other person's formality (Trade Commissioner Service, 2025; Japan External Trade Organization, n.d.).</p>
                         </article>
                     </div>
                     <p class="protocol__takeaway"><strong>Comparison:</strong> Courtesy and attentive listening matter in both countries; Japanese introductions may place more emphasis on hierarchy and formal exchange.</p>
@@ -2404,11 +2423,11 @@
                     <div class="protocol__columns">
                         <article class="protocol__country">
                             <h3>Canada</h3>
-                            <p>Arrive on time for appointments and meetings. If delayed, send a prompt message with a realistic arrival estimate; do not assume a meeting can simply run late.</p>
+                            <p>Arrive on time for appointments and meetings. If delayed, send a prompt message with a realistic arrival estimate; do not assume a meeting can simply run late (Vancouver Island University, n.d.).</p>
                         </article>
                         <article class="protocol__country">
                             <h3>Japan</h3>
-                            <p>Arrive punctually and allow extra time for formal introductions or travel. Meeting preparation and advance materials are important, and discussions may extend while key stakeholders align.</p>
+                            <p>Arrive punctually and allow extra time for formal introductions or travel. Meeting preparation and advance materials are important, and discussions may extend while key stakeholders align (Trade Commissioner Service, 2025).</p>
                         </article>
                     </div>
                     <p class="protocol__takeaway"><strong>Comparison:</strong> Punctuality is important in both countries, while Japanese meetings may include more emphasis on relationship-building and internal alignment.</p>
@@ -2421,11 +2440,11 @@
                     <div class="protocol__columns">
                         <article class="protocol__country">
                             <h3>Canada</h3>
-                            <p>Send an agenda and relevant materials in advance. Meetings commonly allow time for questions and input; confirm responsibilities and next steps before closing.</p>
+                            <p>Send an agenda and relevant materials in advance. Meetings commonly allow time for questions and input; confirm responsibilities and next steps before closing (Vancouver Island University, n.d.).</p>
                         </article>
                         <article class="protocol__country">
                             <h3>Japan</h3>
-                            <p>Send materials in advance and make meetings accessible to the full decision chain. Use nemawashi to test ideas privately and build support before an in-person or formal decision (The Culture Factor Group Oy, n.d.).</p>
+                            <p>Send materials in advance and make meetings accessible to the full decision chain. Informal consultation can help stakeholders raise concerns and build support before a formal decision (Trade Commissioner Service, 2025; The Culture Factor Group Oy, n.d.).</p>
                         </article>
                     </div>
                     <p class="protocol__takeaway"><strong>Comparison:</strong> Preparation is valued in both. Japan may require more consensus-building, while Canada may move toward explicit stakeholder input and a clear decision owner.</p>
@@ -2438,11 +2457,11 @@
                     <div class="protocol__columns">
                         <article class="protocol__country">
                             <h3>Canada</h3>
-                            <p>Use evidence and a respectful, collaborative tone. Invite relevant stakeholders' input, explain trade-offs, and make the decision process and approval steps explicit.</p>
+                            <p>Use evidence and a respectful, collaborative tone. Invite relevant stakeholders' input, explain trade-offs, and make the decision process and approval steps explicit (Vancouver Island University, n.d.).</p>
                         </article>
                         <article class="protocol__country">
                             <h3>Japan</h3>
-                            <p>Present a detailed, credible proposal and show patience as stakeholders reach agreement. Confirm the relevant decision-makers and use a trusted intermediary when appropriate.</p>
+                            <p>Present a detailed, credible proposal and show patience as stakeholders reach agreement. Confirm the relevant decision-makers and use a trusted intermediary when appropriate (Trade Commissioner Service, 2025; Japan External Trade Organization, n.d.).</p>
                         </article>
                     </div>
                     <p class="protocol__takeaway"><strong>Comparison:</strong> Both require a credible case and clear next steps. Japan may favor consensus and long-term relationship-building, while Canada tends to make approval steps and stakeholder input explicit.</p>
@@ -2559,15 +2578,19 @@
 
         <section class="page-panel" id="page-references" role="tabpanel" aria-labelledby="tab-references" tabindex="0" data-page-view hidden>
         <section class="references" aria-labelledby="references-title">
-            <h2 id="references-title">APA References (7th Edition)</h2>
+            <h2 id="references-title">Sources &amp; References</h2>
             <ol>
+                <li id="ref-gac">Global Affairs Canada. (2026, June 1). <em>Canada-Japan relations</em>. <a href="https://www.international.gc.ca/country-pays/japan-japon/relations.aspx?lang=eng" target="_blank" rel="noopener noreferrer">https://www.international.gc.ca/country-pays/japan-japon/relations.aspx?lang=eng</a></li>
+                <li id="ref-canada-languages">Government of Canada. (n.d.). <em>Official languages and bilingualism</em>. Canadian Heritage. <a href="https://www.canada.ca/en/canadian-heritage/services/official-languages-bilingualism.html" target="_blank" rel="noopener noreferrer">https://www.canada.ca/en/canadian-heritage/services/official-languages-bilingualism.html</a></li>
+                <li id="ref-japangov">Government of Japan. (n.d.). <em>About Japan</em>. JapanGov. <a href="https://www.japan.go.jp/japan/" target="_blank" rel="noopener noreferrer">https://www.japan.go.jp/japan/</a></li>
                 <li id="ref-hofstede">Hofstede, G. (2011). Dimensionalizing cultures: The Hofstede model in context. <em>Online Readings in Psychology and Culture, 2</em>(1). <a href="https://doi.org/10.9707/2307-0919.1014" target="_blank" rel="noopener noreferrer">https://doi.org/10.9707/2307-0919.1014</a></li>
-                <li id="ref-culture-factor">The Culture Factor Group Oy. (n.d.). <em>Country comparison tool</em>. Retrieved November 27, 2026, from <a href="https://www.theculturefactor.com/country-comparison-tool?countries=canada%2CJapan" target="_blank" rel="noopener noreferrer">https://www.theculturefactor.com/country-comparison-tool?countries=canada%2CJapan</a></li>
-                <li id="ref-viu">Vancouver Island University. (n.d.). <em>Professional business etiquette</em>. <a href="https://services.viu.ca/career-studio/professional-business-etiquette" target="_blank" rel="noopener noreferrer">https://services.viu.ca/career-studio/professional-business-etiquette</a></li>
                 <li id="ref-jetro">Japan External Trade Organization. (n.d.). <em>Investing in and starting a business in Japan</em>. <a href="https://www.jetro.go.jp/en/invest/setting_up/section1/page1.html" target="_blank" rel="noopener noreferrer">https://www.jetro.go.jp/en/invest/setting_up/section1/page1.html</a></li>
                 <li id="ref-japan-business">Japan National Tourism Organization. (n.d.). <em>Business in Japan</em>. <a href="https://www.japan.travel/en/business/" target="_blank" rel="noopener noreferrer">https://www.japan.travel/en/business/</a></li>
                 <li id="ref-pexels-photo">Misbaa eri. (2025, April 22). <em>Business meeting in modern conference room</em> [Photograph]. Pexels. <a href="https://www.pexels.com/photo/business-meeting-in-modern-conference-room-31739411/" target="_blank" rel="noopener noreferrer">https://www.pexels.com/photo/business-meeting-in-modern-conference-room-31739411/</a></li>
-                <li id="ref-pexels-video">Krukau, Y. (2021, April 28). <em>A group of people in a meeting</em> [Video]. Pexels. <a href="https://www.pexels.com/video/a-group-of-people-in-a-meeting-7692854/" target="_blank" rel="noopener noreferrer">https://www.pexels.com/video/a-group-of-people-in-a-meeting-7692854/</a></li>
+                <li id="ref-pexels-video">Podrez, A. (2020, October 28). <em>People having a meeting</em> [Video]. Pexels. <a href="https://www.pexels.com/video/people-having-a-meeting-5725951/" target="_blank" rel="noopener noreferrer">https://www.pexels.com/video/people-having-a-meeting-5725951/</a></li>
+                <li id="ref-culture-factor">The Culture Factor Group Oy. (n.d.). <em>Country comparison tool</em>. Retrieved November 30, 2026, from <a href="https://www.theculturefactor.com/country-comparison-tool?countries=canada%2CJapan" target="_blank" rel="noopener noreferrer">https://www.theculturefactor.com/country-comparison-tool?countries=canada%2CJapan</a></li>
+                <li id="ref-tcs">Trade Commissioner Service. (2025, July 18). <em>Doing business in Japan</em>. Government of Canada. <a href="https://www.tradecommissioner.gc.ca/en/market-industry-info/search-country-region/country/canada-japan-export.html" target="_blank" rel="noopener noreferrer">https://www.tradecommissioner.gc.ca/en/market-industry-info/search-country-region/country/canada-japan-export.html</a></li>
+                <li id="ref-viu">Vancouver Island University. (n.d.). <em>Professional business etiquette</em>. <a href="https://services.viu.ca/career-studio/professional-business-etiquette" target="_blank" rel="noopener noreferrer">https://services.viu.ca/career-studio/professional-business-etiquette</a></li>
             </ol>
         </section>
         </section>
@@ -2610,7 +2633,7 @@
                 region: "North America",
                 currency: "Canadian dollar (CAD)",
                 languages: "English and French are official languages.",
-                business: "Major sectors include services, energy, natural resources, manufacturing, and technology. Trade with Japan is part of Canada's broader international commerce."
+                business: "Services, energy, natural resources, manufacturing, and technology are key sectors. In 2025, Canada's merchandise exports to Japan were about C$14.6 billion and imports about C$21.1 billion (Global Affairs Canada, 2026)."
             },
             japan: {
                 name: "Japan",
@@ -2618,8 +2641,8 @@
                 capital: "Tokyo",
                 region: "East Asia",
                 currency: "Japanese yen (JPY)",
-                languages: "Japanese is the official and predominant language.",
-                business: "Major sectors include manufacturing, automotive, electronics, finance, technology, and services. Long-term relationships, consensus, and attention to process are important in many organizations."
+                languages: "Japanese is the predominant language.",
+                business: "Japan has a highly developed economy with strengths in manufacturing, automotive, electronics, finance, technology, and services. Business and trade context: Global Affairs Canada (2026); Trade Commissioner Service (2025)."
             }
         };
         const countryDialogFields = {
